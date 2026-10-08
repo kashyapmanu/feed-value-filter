@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="icons/icon32.png" />
+    <title>Feed Value Filter — Audit</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 14px;
+        max-width: 1100px;
+        margin: 24px auto;
+        padding: 0 16px;
+        color: #1a1a1a;
+      }
+      h1 {
+        font-size: 18px;
+        margin-bottom: 4px;
+      }
+      .bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin: 14px 0;
+      }
+      .bar select {
+        padding: 6px 8px;
+        border: 1px solid #c8c8c8;
+        border-radius: 6px;
+      }
+      button {
+        padding: 7px 14px;
+        border: 1px solid #c8c8c8;
+        border-radius: 6px;
+        background: #f5f5f5;
+        font-size: 13px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #eaeaea;
+      }
+      button.primary {
+        background: #2563eb;
+        border-color: #2563eb;
+        color: #fff;
+      }
+      button.primary:hover {
+        background: #1d4ed8;
+      }
+      #summary {
+        font-size: 13px;
+        color: #444;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+      }
+      th,
+      td {
+        border-bottom: 1px solid #e2e2e2;
+        padding: 7px 8px;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: #f7f7f7;
+        position: sticky;
+        top: 0;
+      }
+      td.text {
+        max-width: 360px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+      .shown-yes {
+        color: #b91c1c;
+        font-weight: 600;
+      }
+      .shown-no {
+        color: #6b7280;
+      }
+      #status {
+        font-size: 13px;
+        color: #15803d;
+      }
+      #status.error {
+        color: #b91c1c;
+      }
+      .empty {
+        color: #6b7280;
+        padding: 18px 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Audit log</h1>
+
+    <div class="bar">
+      <label for="platform" style="font-weight: 400">Platform</label>
+      <select id="platform">
+        <option value="">All</option>
+        <option value="youtube">YouTube</option>
+        <option value="reddit">Reddit</option>
+        <option value="x">X</option>
+      </select>
+      <button id="refresh" type="button">Refresh</button>
+      <button id="export" class="primary" type="button">Export JSON</button>
+      <button id="clear" type="button">Clear</button>
+      <span id="status" role="status"></span>
+    </div>
+
+    <div id="summary">Total hidden: 0 &middot; Shown by user later: 0 (0%)</div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Time</th>
+          <th>Platform</th>
+          <th>Source</th>
+          <th>Text</th>
+          <th>Reason</th>
+          <th>Model</th>
+          <th>Shown?</th>
+        </tr>
+      </thead>
+      <tbody id="rows"></tbody>
+    </table>
+
+    <script type="module" src="audit.js"></script>
+  </body>
+</html>

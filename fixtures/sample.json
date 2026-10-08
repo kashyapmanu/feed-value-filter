@@ -1,0 +1,142 @@
+[
+  {
+    "platform": "youtube",
+    "id": "a1",
+    "text": "Build a RAG pipeline from scratch in Python (full tutorial)",
+    "extra": "Example Dev Channel",
+    "label": "keep"
+  },
+  {
+    "platform": "youtube",
+    "id": "a2",
+    "text": "You WON'T BELIEVE what this celebrity did next!!!",
+    "extra": "Gossip Daily",
+    "label": "hide"
+  },
+  {
+    "platform": "youtube",
+    "id": "a3",
+    "text": "Index funds vs. active funds: what 30 years of data shows",
+    "extra": "Money Explained",
+    "label": "keep"
+  },
+  {
+    "platform": "youtube",
+    "id": "a4",
+    "text": "He Was Reborn as the Weakest Mage, Then Crushed Everyone | Manhwa Recap",
+    "extra": "Recap Hub",
+    "label": "hide"
+  },
+  {
+    "platform": "youtube",
+    "id": "a5",
+    "text": "How to prepare for system design interviews in 4 weeks",
+    "extra": "Career Lab",
+    "label": "keep"
+  },
+  {
+    "platform": "youtube",
+    "id": "a6",
+    "text": "Top 10 funniest fails of the week #shorts",
+    "extra": "FailArmy Clone",
+    "label": "hide"
+  },
+  {
+    "platform": "youtube",
+    "id": "a7",
+    "text": "Rust 1.90 released: what's new",
+    "extra": "Rust Weekly",
+    "label": "keep"
+  },
+  {
+    "platform": "youtube",
+    "id": "a8",
+    "text": "Smartphone camera comparison 2026",
+    "extra": "Tech Reviews",
+    "label": "borderline"
+  },
+  {
+    "platform": "youtube",
+    "id": "a9",
+    "text": "Match highlights: semi-final extended cut",
+    "extra": "Sports Central",
+    "label": "borderline"
+  },
+  {
+    "platform": "youtube",
+    "id": "a10",
+    "text": "Strength training for beginners: what the evidence says",
+    "extra": "Evidence Fitness",
+    "label": "keep"
+  },
+  {
+    "platform": "reddit",
+    "id": "b1",
+    "text": "What is this weird thing I found in my garage?",
+    "extra": "r/whatisthisthing",
+    "label": "hide"
+  },
+  {
+    "platform": "reddit",
+    "id": "b2",
+    "text": "My boss's reply to my resignation (screenshot) LMAO",
+    "extra": "r/funny",
+    "label": "hide"
+  },
+  {
+    "platform": "reddit",
+    "id": "b3",
+    "text": "Postmortem: how we cut our Postgres p99 latency by 60%",
+    "extra": "r/programming",
+    "label": "keep"
+  },
+  {
+    "platform": "reddit",
+    "id": "b4",
+    "text": "Caption this photo of my cat",
+    "extra": "r/aww",
+    "label": "hide"
+  },
+  {
+    "platform": "reddit",
+    "id": "b5",
+    "text": "Salary negotiation: what worked for me after 8 years in tech",
+    "extra": "r/cscareerquestions",
+    "label": "keep"
+  },
+  {
+    "platform": "reddit",
+    "id": "b6",
+    "text": "Anyone else's local election results shocking?",
+    "extra": "r/news",
+    "label": "borderline"
+  },
+  {
+    "platform": "x",
+    "id": "c1",
+    "text": "Thread: 12 lessons from shipping an LLM agent to production",
+    "extra": "@devwriter",
+    "label": "keep"
+  },
+  {
+    "platform": "x",
+    "id": "c2",
+    "text": "RATIO'D. Absolute clown take, quote-tweet and dunk on him",
+    "extra": "@dunkaccount",
+    "label": "hide"
+  },
+  {
+    "platform": "x",
+    "id": "c3",
+    "text": "DM me for 10x followers, link in bio",
+    "extra": "@growthbro",
+    "label": "hide"
+  },
+  {
+    "platform": "x",
+    "id": "c4",
+    "text": "New paper on speculative decoding: summary and takeaways",
+    "extra": "@mlresearcher",
+    "label": "keep"
+  }
+]

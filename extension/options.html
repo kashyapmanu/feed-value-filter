@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="icons/icon32.png" />
+    <title>Feed Value Filter — Options</title>
+    <style>
+      body {
+        font-family: system-ui, -apple-system, sans-serif;
+        font-size: 14px;
+        max-width: 440px;
+        margin: 32px auto;
+        padding: 0 16px;
+        color: #1a1a1a;
+      }
+      h1 {
+        font-size: 18px;
+      }
+      .row {
+        margin: 14px 0;
+      }
+      label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+      input[type="text"],
+      input[type="password"],
+      textarea {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 7px 9px;
+        border: 1px solid #c8c8c8;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+      textarea {
+        resize: vertical;
+        font-family: inherit;
+      }
+      .hint {
+        margin-top: 4px;
+        font-size: 12px;
+        color: #666;
+      }
+      .key-row {
+        display: flex;
+        gap: 8px;
+      }
+      .key-row input {
+        flex: 1;
+      }
+      .toggle {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 400;
+        white-space: nowrap;
+      }
+      .checks label {
+        font-weight: 400;
+        margin: 6px 0;
+      }
+      .checks input {
+        margin-right: 6px;
+      }
+      button {
+        padding: 8px 18px;
+        border: none;
+        border-radius: 6px;
+        background: #2563eb;
+        color: #fff;
+        font-size: 14px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #1d4ed8;
+      }
+      #status {
+        margin-left: 10px;
+        color: #15803d;
+      }
+      #status.error {
+        color: #b91c1c;
+      }
+      .links {
+        margin-top: 22px;
+        font-size: 13px;
+      }
+      a {
+        color: #2563eb;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Feed Value Filter</h1>
+
+    <div class="row">
+      <label for="meshKey">Mesh API key</label>
+      <div class="key-row">
+        <input type="password" id="meshKey" autocomplete="off" spellcheck="false" />
+        <span class="toggle">
+          <input type="checkbox" id="showKey" />
+          <label for="showKey" style="display: inline; font-weight: 400">Show</label>
+        </span>
+      </div>
+    </div>
+
+    <div class="row">
+      <label for="model">Model</label>
+      <input type="text" id="model" spellcheck="false" />
+    </div>
+
+    <div class="row">
+      <label for="goals">What do you want from your feed?</label>
+      <textarea id="goals" rows="3" maxlength="600" spellcheck="true" placeholder="e.g. career growth and skills, AI/engineering, personal finance and investing, health and fitness"></textarea>
+      <div class="hint">Comma-separated goals. Anything not serving them is more likely to be hidden. Leave empty for the default. Changing this clears cached verdicts.</div>
+    </div>
+
+    <div class="row checks">
+      <label><input type="checkbox" id="enabled" checked /> Enabled</label>
+      <label><input type="checkbox" id="useNano" checked /> Use nano (cheaper) model</label>
+    </div>
+
+    <div class="row">
+      <button id="save" type="button">Save</button>
+      <span id="status" role="status"></span>
+    </div>
+
+    <div class="links">
+      <a href="audit.html">View audit log &rarr;</a>
+    </div>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>
